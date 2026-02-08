@@ -1,0 +1,17 @@
+# Build outputs
+build/
+*.jar
+*.class
+*.icns
+icon.png
+
+# Mac app bundle
+Sticky Notes.app/
+
+# macOS files
+.DS_Store
+
+# IDE files
+.idea/
+*.iml
+.vscode/
